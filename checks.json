@@ -1,0 +1,47 @@
+{
+  "result": "8/8 PASS",
+  "passed": 8,
+  "total": 8,
+  "checks": [
+    {
+      "name": "main.ts is the authored root entry",
+      "pass": true,
+      "detail": "header, named constants, copyDossierToOutput, buildDossier present"
+    },
+    {
+      "name": "source split into single-job modules",
+      "pass": true,
+      "detail": "7 modules (config.js, input.js, main.js, random.js, render.js, shots.js, world.js); index.html loads src/main.js"
+    },
+    {
+      "name": "exactly four screenshots, each <= 256 KiB at 1280x720",
+      "pass": true,
+      "detail": "4 shots, 01-cover.jpg 139 KiB, 02-pick.jpg 75 KiB, 03-gameover.jpg 55 KiB, 04-well.jpg 142 KiB"
+    },
+    {
+      "name": "cover render is byte-identical across two independent fixed-seed renders",
+      "pass": true,
+      "detail": "two renders, same sha256"
+    },
+    {
+      "name": "one save state in dossier + all four shots",
+      "pass": true,
+      "detail": "WAVE 3 / 38,720 / 48 runs / 8 lives / 53 shards / 74% hull / WELL 2/3 / x13"
+    },
+    {
+      "name": "seven-line run ledger sums exactly to the score",
+      "pass": true,
+      "detail": "12,400 + 9,300 + 6,200 + 4,100 + 3,500 + 2,300 + 920 = 38,720"
+    },
+    {
+      "name": "twelve named waves, boss state machine, x16 cap, WELL interlock, cover rule, game-over lines present",
+      "pass": true,
+      "detail": "12 waves · boss PULL/SPIN/DEVOUR · x16 cap · WELL 15 shards · cover rule · THE WELL TOOK EMBER"
+    },
+    {
+      "name": "dossier + manifest cover all four shots at 1280x720 and the page loads the bundle",
+      "pass": true,
+      "detail": "01-cover.jpg, 02-pick.jpg, 03-gameover.jpg, 04-well.jpg at 1280x720; index.html has the game canvas"
+    }
+  ]
+}

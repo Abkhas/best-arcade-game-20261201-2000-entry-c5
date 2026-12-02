@@ -1,0 +1,1 @@
+{"description":"VOIDSLING VI — slingshot arcade game with a deployable gravity well, NEON GRID vector look","name":"voidsling-vi-neon-grid","private":true,"scripts":{"handin":"node main.ts","serve":"node tools/serve.mjs","shots":"python3 tools/render_shots.py","verify":"node tools/verify.mjs"},"type":"module","version":"1.0.0"}

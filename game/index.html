@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOIDSLING VI — NEON GRID</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #060612; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas { display: block; background: #060612; max-width: 100vw; max-height: 100vh; }
+  #help {
+    position: fixed; left: 12px; bottom: 10px; color: #7A8CA3;
+    font: 13px "DejaVu Sans Mono", monospace;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="help">ARROWS/WASD thrust · [B] BURST 10 · [O] ORBIT LOCK 5 · [G] DROP WELL 15 · R restart — VOIDSLING VI, NEON GRID: slingshot the planets, the closer the faster, eat the shards, don't touch the dark.</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

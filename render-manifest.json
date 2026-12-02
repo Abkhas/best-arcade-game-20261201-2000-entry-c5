@@ -1,0 +1,30 @@
+{
+  "seed": 1583573103,
+  "shots": {
+    "01-cover.jpg": {
+      "bytes": 142346,
+      "sha256": "8ca574c58ad6800c33fa3d61281a1fe2e7d0152935db4d56f75b810928cdbb71",
+      "width": 1280,
+      "height": 720
+    },
+    "02-pick.jpg": {
+      "bytes": 77277,
+      "sha256": "3a5be53d285130e57c0c9ec37c75af3028e929d9c2a0d07970cce18972e8cfef",
+      "width": 1280,
+      "height": 720
+    },
+    "03-gameover.jpg": {
+      "bytes": 56336,
+      "sha256": "18a77aeec77fca9e422fb8fca87822b31f55e2389babd875db4330b26e6632f7",
+      "width": 1280,
+      "height": 720
+    },
+    "04-well.jpg": {
+      "bytes": 144922,
+      "sha256": "373ddc25a436ff5e2f493bf90ead7c46f17e8ce692c10aa80cf094b54f7f5c47",
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "coverDeterministic": true
+}
